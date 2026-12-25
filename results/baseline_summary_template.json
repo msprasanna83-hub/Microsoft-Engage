@@ -1,0 +1,14 @@
+{
+  "challenge": "#28 – Engage / Student Developer Programs (Microsoft)",
+  "domain": "Domain 2 – Software Development & Cloud Technologies",
+  "status": "PENDING_STUDENT_COMPLETION",
+  "note": "Run `python assessment/baseline_assessment.py` to generate genuine results/baseline_result.json. Do not invent scores.",
+  "max_score": 15,
+  "sections": [
+    "Variables, Data Types & Input/Output",
+    "Conditions and Loops",
+    "Logical Thinking",
+    "Problem-Solving Fundamentals",
+    "Debugging Fundamentals"
+  ]
+}
