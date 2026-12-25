@@ -40,7 +40,7 @@ Microsoft-Engage/
 - [x] Verify Python and Git environment locally
 - [x] Student completed baseline assessment (`13/15 — 86.7%`, saved in `results/baseline_result.json`)
 - [x] Recorded genuine baseline scores in `baseline_results.md`
-- [ ] Create and publish `Microsoft-Engage` on GitHub and attach live browser screenshot
+- [x] Published `Microsoft-Engage` on GitHub (`main` branch)
 
 ## How to Run
 
@@ -58,8 +58,8 @@ Runs 5 conditional/loop exercises plus debugging verification examples and print
 
 ## GitHub Publication Status
 
-- **Status:** Prepared locally (Git initialized). Not yet published to GitHub.
-- **Target Repository URL:** `https://github.com/msprasanna83-hub/Microsoft-Engage` *(update status once published)*
+- **Status:** Published on GitHub (`main` branch)
+- **Repository URL:** https://github.com/msprasanna83-hub/Microsoft-Engage
 
 ## Academic Integrity Note
 
