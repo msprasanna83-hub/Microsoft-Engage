@@ -59,7 +59,7 @@ Runs 5 conditional/loop exercises plus debugging verification examples and print
 ## GitHub Publication Status
 
 - **Status:** Prepared locally (Git initialized). Not yet published to GitHub.
-- **Target Repository URL:** `https://github.com/<your-username>/Microsoft-Engage` *(update once published)*
+- **Target Repository URL:** `https://github.com/msprasanna83-hub/Microsoft-Engage` *(update status once published)*
 
 ## Academic Integrity Note
 
