@@ -38,9 +38,9 @@ Microsoft-Engage/
 - [x] Create beginner-friendly programming, logic, problem-solving, and debugging baseline assessment
 - [x] Create runnable Week 1 programming exercises (`variables`, `data types`, `I/O`, `conditionals`, `loops`, `debugging`)
 - [x] Verify Python and Git environment locally
-- [ ] Student completes baseline assessment (`python assessment/baseline_assessment.py`)
-- [ ] Record genuine baseline scores in `baseline_results.md`
-- [ ] Publish repository to GitHub account and attach live repository URL + screenshots
+- [x] Student completed baseline assessment (`13/15 — 86.7%`, saved in `results/baseline_result.json`)
+- [x] Recorded genuine baseline scores in `baseline_results.md`
+- [ ] Create and publish `Microsoft-Engage` on GitHub and attach live browser screenshot
 
 ## How to Run
 

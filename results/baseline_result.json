@@ -1,0 +1,163 @@
+{
+  "challenge": "#28 \u2013 Engage / Student Developer Programs (Microsoft)",
+  "domain": "Domain 2 \u2013 Software Development & Cloud Technologies",
+  "student_name": "Prasanna M S",
+  "timestamp": "2026-12-25T21:23:32",
+  "total_score": 13,
+  "max_score": 15,
+  "percentage": 86.7,
+  "readiness_level": "Strong baseline readiness",
+  "section_scores": {
+    "Variables, Data Types & Input/Output": {
+      "score": 3,
+      "max": 3
+    },
+    "Conditions and Loops": {
+      "score": 3,
+      "max": 3
+    },
+    "Logical Thinking": {
+      "score": 3,
+      "max": 3
+    },
+    "Problem-Solving Fundamentals": {
+      "score": 2,
+      "max": 3
+    },
+    "Debugging Fundamentals": {
+      "score": 2,
+      "max": 3
+    }
+  },
+  "strengths": [
+    "Variables, Data Types & Input/Output",
+    "Conditions and Loops",
+    "Logical Thinking"
+  ],
+  "areas_for_improvement": [
+    "Problem-Solving Fundamentals",
+    "Debugging Fundamentals"
+  ],
+  "responses": [
+    {
+      "id": "Q1",
+      "section": "Variables, Data Types & Input/Output",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "int('42') converts the numeric string to integer 42."
+    },
+    {
+      "id": "Q2",
+      "section": "Variables, Data Types & Input/Output",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "True (without quotes, capitalized) is a bool literal."
+    },
+    {
+      "id": "Q3",
+      "section": "Variables, Data Types & Input/Output",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "print() separates multiple arguments with a single space by default."
+    },
+    {
+      "id": "Q4",
+      "section": "Conditions and Loops",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "74 is less than 80 but >= 60, so 'First Class' prints."
+    },
+    {
+      "id": "Q5",
+      "section": "Conditions and Loops",
+      "user_answer": "A",
+      "correct_answer": "A",
+      "is_correct": true,
+      "explanation": "The loop prints 3, 2, 1 and stops when n reaches 0."
+    },
+    {
+      "id": "Q6",
+      "section": "Conditions and Loops",
+      "user_answer": "C",
+      "correct_answer": "C",
+      "is_correct": true,
+      "explanation": "continue jumps directly to the next loop iteration."
+    },
+    {
+      "id": "Q7",
+      "section": "Logical Thinking",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Universal statement applied to a member implies Priya uses Git."
+    },
+    {
+      "id": "Q8",
+      "section": "Logical Thinking",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Both remainder checks must equal 0 simultaneously using `and`."
+    },
+    {
+      "id": "Q9",
+      "section": "Logical Thinking",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "1->3->7->15->31."
+    },
+    {
+      "id": "Q10",
+      "section": "Problem-Solving Fundamentals",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Clear problem decomposition prevents wasted effort and logic bugs."
+    },
+    {
+      "id": "Q11",
+      "section": "Problem-Solving Fundamentals",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Saving `a` in `temp` prevents overwriting it before assigning to `b`."
+    },
+    {
+      "id": "Q12",
+      "section": "Problem-Solving Fundamentals",
+      "user_answer": "A",
+      "correct_answer": "B",
+      "is_correct": false,
+      "explanation": "Zero sits right on the boundary between positive and negative numbers."
+    },
+    {
+      "id": "Q13",
+      "section": "Debugging Fundamentals",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "`=` is assignment, not comparison (`==`), which causes a SyntaxError."
+    },
+    {
+      "id": "Q14",
+      "section": "Debugging Fundamentals",
+      "user_answer": "C",
+      "correct_answer": "A",
+      "is_correct": false,
+      "explanation": "The loop condition never becomes False, so the loop runs indefinitely."
+    },
+    {
+      "id": "Q15",
+      "section": "Debugging Fundamentals",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Tracebacks tell you the exact error type, message, file, and line."
+    }
+  ]
+}
